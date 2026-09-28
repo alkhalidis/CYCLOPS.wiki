@@ -1,0 +1,45 @@
+This protocol consists of steps to assemble the cycler, which consists of two parts: the chip and the pumps. The chip is prepared is prepared by soldering the shield on to an Arduino chip. The pumps are prepared by soldering them to jumper wires. The cycler is then assembled by attaching the pump wires to the terminal blocks on the shield. 
+### Materials:
+|Item	|Source	|Code 
+|--|--|--
+1x Arduino Uno Rev3	|PiHut	|A000066
+1x Adafruit Shield for Arduino v3 Kit	|PiHut	|ADA1438
+1x Electric Soldering Iron	|ScrewFix	|40326
+1x USB-A to USB-B Cable	|PiHut	|105562
+1x 12V 2A Power Supply, 2.1mm Barrel Jack	|PiHut	|106673
+4x Peristaltic Liquid Pump 12V DC Power	|PiHut	|ADA1150
+Premium Male/Male Jumper Wires	|PiHut	|103192
+Tygon® E-3603 Laboratory Tubing	|Cole-Parmer|	
+
+### Shield-Arduino UNO assembly: 
+<img width="700" height="700" alt="arduino-uno-rev3" src="https://github.com/user-attachments/assets/9c3bce05-dd59-4eac-9fa4-4748efe56cf4" />
+
+1.	Break apart a 0.1" header from the shield kit (ADA1438) into 6, 8 and 10-pin long pieces.
+
+<img width="600" height="450" alt="sheild kit" src="https://github.com/user-attachments/assets/b839d52e-cead-4f87-a829-0b2a21d16323" />
+
+2.	Slip the long ends into the headers of the Arduino.
+<img width="640" height="480" alt="adafruit_products_headerplace" src="https://github.com/user-attachments/assets/6d2d79c0-4429-4113-b80c-84e0e12e398e" />
+
+3.	Place the assembled shield on top of the Arduino so that all the short parts of the header are sticking through the outer set of pads.
+<img width="640" height="480" alt="2_adafruit_products_shieldplace" src="https://github.com/user-attachments/assets/f7217c25-4498-4576-a0e6-97ffb6e1019c" />
+
+4.	Solder each one of the pins into the shield to make a secure connection.
+
+<img width="640" height="480" alt="3_adafruit_products_solder1" src="https://github.com/user-attachments/assets/c536630b-d282-4c47-acc9-399ee5fb32f0" />
+<img width="640" height="480" alt="4_adafruit_products_solder4" src="https://github.com/user-attachments/assets/4d3fa2bd-3dc8-4940-9bd9-6c1f5c7b5ff6" />
+
+### Pump assembly:
+1.	Strip one end of two jumper wires to expose the metal centre.
+2.	Solder the exposed end of each of the wires to one terminal of Pump1 (P1). 
+3.	Insert the other ends of the wires in the M1 terminal of the shield, noting the polarity of the connections as shown in SFig. 3A-B. Using a screwdriver, secure the connection by screwing the wire in place.
+4.	Repeat the process for Pump2, Pump3 and Pump4, inserting the wires in the M2, M3 and M4 terminals of the shield, respectively. 
+5.	Attach the power jumper in place, as shown in SFig. 3a.
+6.	Remove the tubes that come with the pump, and insert an equal length of tube in the white connector of the pump
+7.	Attach the power and USB-B cables. 
+Software installation
+This section contains code adapted from NanoJ-Fluidics GUI and enables users to install and operate the pump control software from within the NIS software as a macro. For other options please refer to the NanoJ-Fluidics GUI page. 
+1.	Install the Arduino IDE 
+2.	Install the Adafruit Motorshield Library through the Arduino IDE user interface
+3.	To operate the pumps, download the “1_Pump_Control_Software.mac” from CYCLOPS/Cyclic Imaging and place it in the Macro folder of the NIS system. This is commonly located in “C:\Program Files\Nikon\Shared\Macros” but user specific system may be different. Alternatively, open the “1_Pump_Control_Software.mac” file as a text document, select all and copy, then go to the “Macro” tab within the NIS software, select “New”, paste the code and save it as “1_Pump_Control_Software.mac”.
+4.	Repeat step 3 for the “2_PreImage.mac and “3_PostImage.mac” files found in the same GitHub directory. 
