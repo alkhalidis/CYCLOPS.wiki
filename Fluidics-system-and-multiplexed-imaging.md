@@ -12,24 +12,34 @@ Premium Male/Male Jumper Wires	|PiHut	|103192
 Tygon® E-3603 Laboratory Tubing	|Cole-Parmer|	
 
 ### Shield-Arduino UNO assembly: 
+
+This section was adapted from [Adafruit](https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/install-headers)
+
 <img width="700" height="700" alt="arduino-uno-rev3" src="https://github.com/user-attachments/assets/9c3bce05-dd59-4eac-9fa4-4748efe56cf4" />
 
 1.	Break apart a 0.1" header from the shield kit (ADA1438) into 6, 8 and 10-pin long pieces.
 
 <img width="600" height="450" alt="sheild kit" src="https://github.com/user-attachments/assets/b839d52e-cead-4f87-a829-0b2a21d16323" />
 
-2.	Slip the long ends into the headers of the Arduino.
-<img width="640" height="480" alt="adafruit_products_headerplace" src="https://github.com/user-attachments/assets/6d2d79c0-4429-4113-b80c-84e0e12e398e" />
+2.	Slip the long ends of the pins into the headers of the Arduino.
+
+<img width="640" height="480" alt="adafruit_products_headerplace_edited" src="https://github.com/user-attachments/assets/04ca4f4b-6450-41f3-b7c6-a937bc523424" />
 
 3.	Place the assembled shield on top of the Arduino so that all the short parts of the header are sticking through the outer set of pads.
+> Picture of the shield here is simplified. The shield from the kit would have all the terminal blocks attached to it.
+
 <img width="640" height="480" alt="2_adafruit_products_shieldplace" src="https://github.com/user-attachments/assets/f7217c25-4498-4576-a0e6-97ffb6e1019c" />
 
 4.	Solder each one of the pins into the shield to make a secure connection.
 
-<img width="640" height="480" alt="3_adafruit_products_solder1" src="https://github.com/user-attachments/assets/c536630b-d282-4c47-acc9-399ee5fb32f0" />
-<img width="640" height="480" alt="4_adafruit_products_solder4" src="https://github.com/user-attachments/assets/4d3fa2bd-3dc8-4940-9bd9-6c1f5c7b5ff6" />
+<img width="640" height="480" alt="3_adafruit_products_solder1_edited" src="https://github.com/user-attachments/assets/2bc5bc88-70d3-4df6-ac48-f72ebf4b7575" />
+
+That's it, you are now ready to add the pumps!
 
 ### Pump assembly:
+
+<img width="112" height="105" alt="pump" src="https://github.com/user-attachments/assets/65bdccc6-9533-4e05-863b-45947d4c1493" />
+
 1.	Strip one end of two jumper wires to expose the metal centre.
 2.	Solder the exposed end of each of the wires to one terminal of Pump1 (P1). 
 3.	Insert the other ends of the wires in the M1 terminal of the shield, noting the polarity of the connections as shown in SFig. 3A-B. Using a screwdriver, secure the connection by screwing the wire in place.
