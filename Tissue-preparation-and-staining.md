@@ -37,6 +37,7 @@ This protocol details the optimised procedure for sample freezing, sectioning an
 * Acetone
 * Methanol 
 * DMSO ampoules (Sigma, 1034240005)
+
 ### Buffers
 * TE buffer: 10 mM Tris pH 8.0 (Teknova), 1 mM EDTA in ddH2O.
 * Buffer1: 0.5% BSA, 5mM EDTA in PBS. (100ml of PBS, 0.5g BSA, 1ml of 500mM EDTA).
@@ -50,7 +51,8 @@ This protocol details the optimised procedure for sample freezing, sectioning an
 * Buffer 4: 10mM Tris pH7.5, 10mM MgCl2, 0.1% Triton, 150mM NaCl.
 * Rendering buffer: 20% DMSO (v/v) in buffer 4.
 * Rendering mix: Fluorescent oligo (1:1000), Hoechst (1:500), Salmon sperm DNA (1:20) in rendering buffer.
-Stripping buffer:  80% DMSO (v/v) in buffer 4.
+* Stripping buffer:  80% DMSO (v/v) in buffer 4.
+
 ### Procedure
 1.	Defrost the samples at room temperature for 2min and dry by wiping the back of the coverslip with tissue paper.
 2.	Dip dried coverslip-mounted sections for 10min into room temperature acetone, then fully dry for 2min at RT.
@@ -73,10 +75,11 @@ Stripping buffer:  80% DMSO (v/v) in buffer 4.
 19.	Incubate the tissue with BS3 in PBS (3mg per mL) for 20min. 
 20.	Wash sections in a PBS bath then in a bath containing Buffer3.
 > Tip: Fixed specimen can be stored in Buffer3 at 4°C until the rendering multicycle experiment. This is stable for up to two weeks.
+
 For single cycle imaging:
-1.	Wash sections in Buffer4.
+1.	Wash sections in Buffer 4.
 2.	Wash sections twice with rendering buffer, 5min each.
 3.	Add rendering mix and incubate for 5min.
 4.	Wash 3x in rendering buffer. 
-5.	Wash 1x with Buffer4.
-6.	Mount in Buffer4 and image.
+5.	Wash 1x with Buffer 4.
+6.	Mount in Buffer 4 and image. DO NOT mount in any other material as standard mounting media contains DMSO and will result in loss of signal
