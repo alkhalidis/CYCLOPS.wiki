@@ -43,13 +43,12 @@ That's it, you are now ready to add the pumps!
 
 
 2.	Solder the exposed end of each of the wires to one terminal of Pump1. 
-<img width="200" height="200" alt="pump" src="https://github.com/user-attachments/assets/6c13bc41-ceb0-4abd-8a16-097c4facb86b" />
+<img width="220" height="200" alt="pump" src="https://github.com/user-attachments/assets/6c13bc41-ceb0-4abd-8a16-097c4facb86b" />
 
 <img width="200" height="200" alt="pump_wired" src="https://github.com/user-attachments/assets/d221d176-2854-4984-b20e-6b2c463ddffc" />
 
 3.	Insert the other ends of the wires in the M1 terminal of the shield, noting the polarity of the connections. Using a screwdriver, secure the connection by screwing the wire in place.
-
-<img width="300" height="300" alt="arduino-wired" src="https://github.com/user-attachments/assets/75584159-1fd7-4aff-8e6a-a9ce159071bd" />
+<img width="300" height="300" alt="arduino-wired" src="https://github.com/user-attachments/assets/58f325ae-9808-467b-acc4-64d15f22aa75" />
 
 4.	Repeat the process for Pump2, Pump3 and Pump4, inserting the wires in the M2, M3 and M4 terminals of the shield, respectively. 
 <img width="670" height="450" alt="Final_outline" src="https://github.com/user-attachments/assets/1a282b29-6084-4842-be00-d07dfd2956e0" />
