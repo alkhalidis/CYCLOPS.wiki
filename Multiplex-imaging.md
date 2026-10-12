@@ -58,36 +58,37 @@ Congratulations! You have successfully set up the cycler.
 1.	When multiplex-imaging for the first time, download the [CYCLOPS_JOB.bin](https://github.com/alkhalidis/CYCLOPS/blob/main/Cyclic%20Imaging/CYCLOPS_JOB.bin) script and add it to the JOBS directory of the NIS system.
 2.	With the coverslip-mounted stage secure on the microscope, run the [2_PreImage.mac](https://github.com/alkhalidis/CYCLOPS/blob/main/Cyclic%20Imaging/2_PreImage.mac) from the 'Macros' menu. This would have been downloaded during [Software installation](https://github.com/alkhalidis/CYCLOPS/wiki/Fluidics-system-set-up#software-installation). At the rendering stage, add rending buffer containing hoechst only, without secondary oligos. This will aloow you to visualise the tissue in the next step to focus the objective.
 3.	Once the macro run is complete, ensure the objective is in the centre of the coverslip, then slowly move the objective towards the coverslip till it focusses on the tissue, being careful not to hit the coverslip or the grease surrounding it. You can monitor this either on the screen or down the eye-piece.
-3.	Once manually focused, click ‘find perfect focus’ in the NIS software. This will allow the microscope to calculate the distance between the objective and the coverslip, switching the PFS function and maintaining focus throughout imaging.
-4.	Switch on the DAPI channel so you can see the tissue down the eye-piece
-5.	In the JOBS menu of the NIS system, double click on the “CYCLOPS_JOB” script. This will activate it and allow you to go through all the steps to set the following:
-a.	Select the microscope lasers imaging parameters
-b.	Specify the number of cycles required
-c.	Specify the number of Z stacks required
-d.	Register the upper left and bottom right corners of the tissue for the overview image
-6.	Click start. The microscope will first produce an overview image. 
-7.	Select the polygon tool, then on the overview image produced draw regions of interest (ROIs). 
-Tip: ROIs will be numbered sequentially and can be renamed by right-clicking on them. Alternatively, a screenshot of the ROIs can be taken and the ROIs renamed downstream after image acquisition. 
-8.	Once all the ROIs are drawn, go back to the JOBs screen and click “Continue”.
-9.	The “PreImage.mac” macro will start:
-a.	Withdraw liquid
-b.	Add rendering buffer
-c.	Wait for 60s
-d.	Withdraw liquid
-e.	Wait for 5min – this is the incubation step for the secondary oligo, where 1ml of the secondary oligo mix should be added using a pipette.
-f.	Withdraw liquid 
-g.	Wash twice with rendering buffer, 1min each
-h.	Add Buffer4 
-i.	Image 	
-10.	Once all ROIs have been imaged, the “PostImage.mac” macro will automatically start:
-a.	Withdraw liquid
-b.	Add stripping buffer 3x, 3min each.
-c.	Wash 2x with rendering mix
-d.	Add buffer4
-e.	Wait for user to start next cycle
-11.	Click “Continue”. This will start the next cycle, repeating steps 9 and 10 till all cycles specified in the JOBS have completed
-12.	Once all cycles are completed, the images will be saved by ROIs
-13.	Open each ROI in the NIS system, apply maximum intensity projection on Z, then stitch using “blending” on the MIP image. Both these options can be found in the “Processing” drop down menu in the “Image” tab.
-14.	Save the MIP stitched images for preprocessing in ImageJ.
+4.	Once manually focused, click ‘find perfect focus’ in the NIS software. This will allow the microscope to calculate the distance between the objective and the coverslip, switching the PFS function and maintaining focus throughout imaging.
+5.	Switch on the DAPI channel so you can see the tissue down the eye-piece
+6.	In the JOBS menu of the NIS system, double click on the “CYCLOPS_JOB” script. This will activate it and allow you to go through all the steps to set the following:
+      * Select the microscope lasers imaging parameters
+      * Specify the number of cycles required
+      * Specify the number of Z stacks required
+      * Register the upper left and bottom right corners of the tissue for the overview image
+7. Click start. The microscope will first produce an overview image. 
+8. Select the polygon tool, then on the overview image produced draw regions of interest (ROIs). 
+
+> Tip: ROIs will be numbered sequentially and can be renamed by right-clicking on them. Alternatively, a screenshot of the ROIs can be taken and the ROIs renamed downstream after image acquisition. 
+
+9.	Once all the ROIs are drawn, go back to the JOBs screen and click “Continue”.
+10.	The “PreImage.mac” macro will start:
+      * Withdraw liquid
+      * Add rendering buffer
+      * Wait for 60s
+      * Withdraw liquid
+      * Wait for 5min – this is the incubation step for the secondary oligo, where 1ml of the rendering buffer containing secondary oligo mix and nuclear stain should be added using a pipette.
+      * Withdraw liquid 
+      * Wash twice with rendering buffer, 1min each
+      * Add Buffer4 
+      * Image 	
+11.	Once all ROIs have been imaged, the “PostImage.mac” macro will automatically start:
+      * Withdraw liquid
+      * Add stripping buffer 3x, 3min each.
+      * Wash 2x with rendering mix
+      * Add buffer4
+      * Wait for user to start next cycle
+12.	Click “Continue”. This will start the next cycle, repeating steps 10 and 11 till all cycles specified in the JOBS have completed
+13.	Once all cycles are completed, the images will be saved by ROIs.
+14.	(optional) Open each ROI in the NIS system, apply maximum intensity projection on Z, then stitch using “blending” on the MIP image. Both these options can be found in the “Processing” drop down menu in the “Image” tab. Save the MIP stitched images for pre-processing in ImageJ.
 
  
