@@ -56,3 +56,11 @@ That's it, you are now ready to add the pumps!
 
 5.	Attach the power jumper, as well as the power and USB-B cables in place, as shown above.
 6.	Remove the tubes that come with the pump, and insert an equal length of tube in the white connector of the pump
+
+### Software installation
+This section contains code adapted from NanoJ-Fluidics GUI and enables users to install and operate the pump control software from within the NIS software as a macro. For other options please refer to the NanoJ-Fluidics GUI page. 
+1.	Install the [Arduino IDE](https://www.arduino.cc/en/Main/Software) 
+2.	Install the [Adafruit Motorshield Library](https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/install-software) through the Arduino IDE user interface
+3.	To operate the pumps, download the “1_Pump_Control_Software.mac” found [here](https://github.com/alkhalidis/CYCLOPS/tree/main/Cyclic%20Imaging) and place it in the Macro folder of the NIS system. This is commonly located in “C:\Program Files\Nikon\Shared\Macros” but user specific system may be different. Alternatively, open the “1_Pump_Control_Software.mac” file as a text document, select all and copy, then go to the “Macro” tab within the NIS software, select “New”, paste the code and save it as “1_Pump_Control_Software.mac”.
+4.	Repeat step 3 for the “2_PreImage.mac and “3_PostImage.mac” files found in the same GitHub directory. 
+
