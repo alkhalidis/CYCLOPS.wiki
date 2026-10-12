@@ -1,6 +1,6 @@
 This protocol details the optimised procedure for sample freezing, sectioning and staining for multiplexed cyclic imaging, adapted from published protocols.
 ## Tissue preparation
-### Materials:
+### Materials
 * 1x phosphate buffered saline (PBS)
 * Tissue-Tek® O.C.T. Compound (Labtech, 4583)
 * Casset
@@ -8,7 +8,7 @@ This protocol details the optimised procedure for sample freezing, sectioning an
 * Dry ice
 * Glass coverslips (Merck, CLS2980243)
 * 0.1% poly-L-Lysine (Merck, P8920)
-### Procedure:
+### Procedure
 1. Harvest samples in PBS.
 2. Embed sample in OCT:
    * Roll sample on a piece of tissue paper.
@@ -22,7 +22,7 @@ This protocol details the optimised procedure for sample freezing, sectioning an
 5.	Cut 10µm sections and mount on coverslips. Store in -80°C until staining.
 
 ## Tissue staining
-### Materials:
+### Materials
 * 1x PBS
 * BSA
 * 500mM EDTA pH 8.0
@@ -37,7 +37,7 @@ This protocol details the optimised procedure for sample freezing, sectioning an
 * Acetone
 * Methanol 
 * DMSO ampoules (Sigma, 1034240005)
-* Buffers:
+### Buffers
 * TE buffer: 10 mM Tris pH 8.0 (Teknova), 1 mM EDTA in ddH2O.
 * Buffer1: 0.5% BSA, 5mM EDTA in PBS. (100ml of PBS, 0.5g BSA, 1ml of 500mM EDTA).
 * Buffer2: 200mM phosphate buffer, 0.5M NaCl in dH2O, then diluted 1:1 in Buffer1.
@@ -51,7 +51,7 @@ This protocol details the optimised procedure for sample freezing, sectioning an
 * Rendering buffer: 20% DMSO (v/v) in buffer 4.
 * Rendering mix: Fluorescent oligo (1:1000), Hoechst (1:500), Salmon sperm DNA (1:20) in rendering buffer.
 Stripping buffer:  80% DMSO (v/v) in buffer 4.
-### Procedure:
+### Procedure
 1.	Defrost the samples at room temperature for 2min and dry by wiping the back of the coverslip with tissue paper.
 2.	Dip dried coverslip-mounted sections for 10min into room temperature acetone, then fully dry for 2min at RT.
 3.	Draw around the edges of the coverslip with a pap pen.
